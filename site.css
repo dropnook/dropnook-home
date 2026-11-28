@@ -105,8 +105,10 @@ h1 em{font-style:normal; color:var(--dn);
 .product.uso{--accent:var(--uso); --accent-soft:var(--uso-soft); --on-accent:var(--uso-on)}
 /* the whole card opens the product's site (its first button stretched over the card); GitHub and the licence stay their own links */
 .product{position:relative; transition:transform .15s ease, box-shadow .15s ease}
-.product .btn.two::after{content:""; position:absolute; inset:0; border-radius:var(--radius)}
-.product .btn.ghost, .product .meta a{position:relative; z-index:1}
+/* The main button's ::after spans the whole card; it must lie above the positioned list items (or a
+   hovered card sends the first click to the text), and the other links above it. */
+.product .btn.two::after{content:""; position:absolute; inset:0; border-radius:var(--radius); z-index:1}
+.product .btn.ghost, .product .meta a{position:relative; z-index:2}
 .product:hover{transform:translateY(-2px); cursor:pointer}
 @media (prefers-reduced-motion:reduce){ .product, .product:hover{transition:none; transform:none} }
 .product.zp{--accent:var(--zp); --accent-soft:var(--zp-soft); --on-accent:var(--zp-on)}
