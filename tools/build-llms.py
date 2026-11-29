@@ -76,7 +76,7 @@ def build():
         gh[c["key"]]["committed"] = last_commit(c["code"], gh[c["key"]]["default_branch"])
 
     short = [f"# dropnook.app", "", f"> {head_en['h1']}. {head_en['lead']}", "",
-             f"dropnook makes apps to host yourself. "
+             f"dropnook makes apps for your home server. "
              f"German: {SITE}/de/ · the full list: {SITE}/llms-full.txt", "", "## Products", ""]
     for c in en:
         short.append(f"- [{c['name']}]({c['site']}): {c['what']} Code: {c['code']} ({c['licence']})")

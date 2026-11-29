@@ -1,8 +1,8 @@
 # dropnook.app
 
-> Apps for your home server. One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All of them run on your own server.
+> Apps for your home server. One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All of them run on your own server; Zeropunch also works without one.
 
-dropnook makes apps to host yourself. German: https://dropnook.app/de/ · the full list: https://dropnook.app/llms-full.txt
+dropnook makes apps for your home server. German: https://dropnook.app/de/ · the full list: https://dropnook.app/llms-full.txt
 
 ## Products
 

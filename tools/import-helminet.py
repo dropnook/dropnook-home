@@ -2,7 +2,7 @@
 """Fills «From the neighbourhood» / «Aus der Nachbarschaft» from helminet.ch.
 
 Reads helmi1987's own projects from https://helminet.ch/llms-full.txt (the section «Eigene Projekte»; the supported
-ones are dropnook's two products, already on this page) and writes the cards between the markers
+ones are dropnook's Drop and Unraid Secretary Office, already on this page) and writes the cards between the markers
 <!-- helminet:start --> and <!-- helminet:end --> in index.html and de/index.html.
 
 neighbours/helminet.json holds what helminet.ch can't say: our own German and English sentence and meta line per

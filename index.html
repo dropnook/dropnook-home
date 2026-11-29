@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>dropnook — apps to host yourself</title>
-<meta name="description" content="dropnook makes apps for your own server: Drop, instant sharing for your home network, the Unraid Secretary Office, a whole team that supports you in running your server, and Zeropunch, a punch clock that knows nothing about you.">
+<title>dropnook — apps for your home server</title>
+<meta name="description" content="dropnook makes apps for your own server: Drop, instant sharing for your home network, the Unraid Secretary Office, a whole team that supports you in running your Unraid server, and Zeropunch, a punch clock that knows nothing about you.">
 <link rel="canonical" href="https://dropnook.app/">
 <link rel="alternate" hreflang="en" href="https://dropnook.app/">
 <link rel="alternate" hreflang="de" href="https://dropnook.app/de/">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="dropnook">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="de_CH">
-<meta property="og:title" content="dropnook — apps to host yourself">
+<meta property="og:title" content="dropnook — apps for your home server">
 <meta property="og:description" content="Drop — instant sharing for your home network. Unraid Secretary Office — a whole team for your Unraid server. Zeropunch — a punch clock that knows nothing about you.">
 <meta property="og:url" content="https://dropnook.app/">
 <meta property="og:image" content="https://dropnook.app/social-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="dropnook — Drop, Unraid Secretary Office and Zeropunch, apps to host yourself">
+<meta property="og:image:alt" content="dropnook — Drop, Unraid Secretary Office and Zeropunch, apps for your home server">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5F7F8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E131A" media="(prefers-color-scheme: dark)">
@@ -60,8 +60,8 @@
    "@type": "WebPage",
    "@id": "https://dropnook.app/#page",
    "url": "https://dropnook.app/",
-   "name": "dropnook — apps to host yourself",
-   "description": "dropnook makes apps for your own server: Drop, instant sharing for your home network, the Unraid Secretary Office, a whole team that supports you in running your server, and Zeropunch, a punch clock that knows nothing about you.",
+   "name": "dropnook — apps for your home server",
+   "description": "dropnook makes apps for your own server: Drop, instant sharing for your home network, the Unraid Secretary Office, a whole team that supports you in running your Unraid server, and Zeropunch, a punch clock that knows nothing about you.",
    "inLanguage": "en",
    "isPartOf": {
     "@id": "https://dropnook.app/#site"
@@ -130,7 +130,7 @@
    }
   },
   {
-   "@type": "SoftwareApplication",
+   "@type": "WebApplication",
    "@id": "https://zeropunch.dropnook.app/#software",
    "name": "Zeropunch",
    "description": "A punch clock that knows nothing about you.",
@@ -138,7 +138,7 @@
    "sameAs": "https://zeropunch.dropnook.app/",
    "applicationCategory": "UtilitiesApplication",
    "applicationSubCategory": "Time tracking",
-   "operatingSystem": "Web browser; self-hosted: Linux (Docker)",
+   "operatingSystem": "Any (web browser); self-hosted: Linux (Docker)",
    "isAccessibleForFree": true,
    "offers": {
     "@type": "Offer",
@@ -182,7 +182,7 @@
   <div class="wrap">
     <p class="kicker">Self-hosted</p>
     <h1>Apps for your <em>home server</em></h1>
-    <p class="lead">One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All of them run on your own server.</p>
+    <p class="lead">One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All of them run on your own server; Zeropunch also works without one.</p>
   </div>
 </section>
 
@@ -232,7 +232,7 @@
         </picture></h2>
         <p class="what">A punch clock that knows nothing about you.</p>
         <ul class="does">
-          <li>One button, «Punch», and a list of your times — on your phone, in the browser.</li>
+          <li>One button, «Punch in/out», and a list of your times — on your phone, in the browser.</li>
           <li>Punch with an NFC sticker: hold your phone to a sticker on your locker, desk, notebook or bag, and the punch is made.</li>
           <li>Every punch is encrypted in the browser; the server never sees a working time. No e-mail, no real name.</li>
           <li>Use it right away, no server of your own needed — or run your own copy with Docker.</li>
@@ -393,6 +393,7 @@
       · <a href="https://github.com/dropnook">GitHub</a>
       · <a href="https://drop.dropnook.app/">Drop</a>
       · <a href="https://uso.dropnook.app/">Unraid Secretary Office</a>
+      · <a href="https://zeropunch.dropnook.app/">Zeropunch</a>
       · <a href="https://helminet.ch/">Helminet</a></p>
     <p class="fine">Unraid is a trademark of Lime Technology, Inc.; AirDrop is a trademark of Apple Inc. dropnook is independent and not affiliated with either company. Helminet is an independent project by helmi1987; the logo and project descriptions come from helminet.ch. This site sets no cookies and loads nothing from third parties.</p>
   </div>

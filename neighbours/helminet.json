@@ -1,5 +1,7 @@
 {
   "order": [
+    "guest-portal-helminet",
+    "portnook",
     "bierkasse",
     "babyphone-cam",
     "tapo-snapshot-catcher",
@@ -81,6 +83,16 @@
       "meta_de": "PHP · Laravel · App fürs Handy (PWA)",
       "meta_en": "PHP · Laravel · phone app (PWA)",
       "upstream": "Schluss mit Strichliste und Münzdose: Unsere Bierkasse fürs Büro ist jetzt digital. 🍺 Bier abstreichen, Guthaben bar oder per TWINT aufladen, der Kassier bestätigt – mit Lagerstand und Statistik. Läuft als App auf dem Handy."
+    },
+    "portnook": {
+      "de": "Dienste zu Hause von überall erreichbar, über eine VPN-Portweiterleitung, mit eigenem myaddr.tools-Namen und Let's-Encrypt-Zertifikat. Zu Hause bleibt kein Port offen.",
+      "en": "Home services reachable from anywhere through a VPN port forward, with your own myaddr.tools name and a Let's Encrypt certificate. No open port at home.",
+      "upstream": "Home services reachable from anywhere through a VPN port forward, with your own myaddr.tools name and a Let's Encrypt certificate. No open port at home."
+    },
+    "guest-portal-helminet": {
+      "de": "Selbst gehostetes Captive Portal für MikroTik-RouterOS-7-Hotspots: Gäste melden sich per Code, SMS, Social Login (Google, Apple, Facebook, GitHub, Microsoft), AD/LDAP oder Freigabe durch den Admin an. Laravel und FreeRADIUS in einem Docker-Image, mehrere Standorte im Verbund.",
+      "en": "Self-hosted captive portal for MikroTik RouterOS 7 hotspots: guest login by code, SMS, social login (Google, Apple, Facebook, GitHub, Microsoft), AD/LDAP or admin approval. Laravel + FreeRADIUS in one Docker image, multi-site with federation.",
+      "upstream": "Self-hosted captive portal for MikroTik RouterOS 7 hotspots: guest login by code, SMS, social login (Google, Apple, Facebook, GitHub, Microsoft), AD/LDAP or admin approval. Laravel + FreeRADIUS in one Docker image, multi-site with federation."
     }
   }
 }

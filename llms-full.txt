@@ -1,8 +1,8 @@
 # dropnook.app
 
-> Apps for your home server. One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All of them run on your own server.
+> Apps for your home server. One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All of them run on your own server; Zeropunch also works without one.
 
-> Apps für deinen Heimserver. Eine teilt Text und Dateien zwischen deinen Geräten, eine unterstützt dich bei der Serveradministration, eine stempelt deine Arbeitszeit. Alle laufen auf deinem eigenen Server.
+> Apps für deinen Heimserver. Eine teilt Text und Dateien zwischen deinen Geräten, eine unterstützt dich bei der Serveradministration, eine stempelt deine Arbeitszeit. Alle laufen auf deinem eigenen Server; Zeropunch geht auch ohne.
 
 ## Eigene Projekte
 
@@ -48,7 +48,7 @@ A whole team supports you in running your Unraid server — eleven characters, e
 
 ### Zeropunch
 
-A punch clock that knows nothing about you. One button, «Punch», and a list of your times — on your phone, in the browser. Punch with an NFC sticker: hold your phone to a sticker on your locker, desk, notebook or bag, and the punch is made. Every punch is encrypted in the browser; the server never sees a working time. No e-mail, no real name. Use it right away, no server of your own needed — or run your own copy with Docker.
+A punch clock that knows nothing about you. One button, «Punch in/out», and a list of your times — on your phone, in the browser. Punch with an NFC sticker: hold your phone to a sticker on your locker, desk, notebook or bag, and the punch is made. Every punch is encrypted in the browser; the server never sees a working time. No e-mail, no real name. Use it right away, no server of your own needed — or run your own copy with Docker.
 
 - Projektseite: https://zeropunch.dropnook.app/
 - Quellcode: https://github.com/dropnook/zeropunch
@@ -58,10 +58,10 @@ A punch clock that knows nothing about you. One button, «Punch», and a list of
 - Letzte Änderung: 2026-11-29
 - Letzter Commit: 2026-11-29T21:10:43Z
 - Tags: end-to-end-encryption, privacy, punch-clock, pwa, stempel-uhr, stempeluhr, time-tools, time-tracking, timetools, zero-knowledge, zero-trust, zeropunch
-- Beschreibung (de): Eine Stempeluhr, die nichts über dich weiss. Ein Knopf, «Stempeln», und eine Liste deiner Zeiten — auf dem Handy, im Browser. Punchen mit NFC-Kleber: Handy an den Kleber an Spind, Pult, Notebook oder Tasche halten, und der Punch ist gemacht. Jeder Stempel wird schon im Browser verschlüsselt; der Server sieht nie eine Arbeitszeit. Keine E-Mail, kein echter Name. Sofort nutzbar, ohne eigenen Server — oder als eigene Kopie selbst betreiben, mit Docker.
+- Beschreibung (de): Eine Stempeluhr, die nichts über dich weiss. Ein Knopf, «Punch in/out», und eine Liste deiner Zeiten — auf dem Handy, im Browser. Punchen mit NFC-Kleber: Handy an den Kleber an Spind, Pult, Notebook oder Tasche halten, und der Punch ist gemacht. Jeder Punch wird schon im Browser verschlüsselt; der Server sieht nie eine Arbeitszeit. Keine E-Mail, kein echter Name. Sofort nutzbar, ohne eigenen Server — oder als eigene Kopie selbst betreiben, mit Docker.
 - Kurz (en): A punch clock that knows nothing about you.
 - Kurz (de): Eine Stempeluhr, die nichts über dich weiss.
-- Webseite (de): https://zeropunch.dropnook.app/
+- Webseite (de): https://zeropunch.dropnook.app/de/
 - Logo: https://dropnook.app/logos/zeropunch-icon.svg
 - Logo (Titel, hell): https://dropnook.app/logos/zeropunch-title-light.svg
 - Logo (Titel, dunkel): https://dropnook.app/logos/zeropunch-title-dark.svg
