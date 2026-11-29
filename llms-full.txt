@@ -1,8 +1,8 @@
 # dropnook.app
 
-> Two helpful tools for your home server. One shares text and files between your devices, the other supports you in running your Unraid server.
+> Three helpful tools for your home server. One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All three run on your own server.
 
-> Zwei hilfreiche Werkzeuge für deinen Heimserver. Das eine teilt Text und Dateien zwischen deinen Geräten, das andere unterstützt dich bei der Serveradministration.
+> Drei hilfreiche Werkzeuge für deinen Heimserver. Eines teilt Text und Dateien zwischen deinen Geräten, eines unterstützt dich bei der Serveradministration, eines stempelt deine Arbeitszeit. Alle drei laufen auf deinem eigenen Server.
 
 ## Eigene Projekte
 

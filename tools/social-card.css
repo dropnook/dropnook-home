@@ -1,0 +1,17 @@
+/* The 1200×630 card behind social-preview.png (see social-card.html). */
+html,body{margin:0; width:1200px; height:630px; overflow:hidden}
+body{box-sizing:border-box; padding:54px 72px 0; color:#E8EDF2; font:500 24px/1.35 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+     background:radial-gradient(700px 420px at 0% 100%, #13302F, transparent 70%), radial-gradient(700px 420px at 100% 100%, #3A1A14, transparent 70%), #0E131A}
+header{display:flex; align-items:center; gap:22px}
+header img{width:80px; height:80px; border-radius:18px}
+header b{font-size:54px; font-weight:800; letter-spacing:-.02em}
+.sub{margin:30px 0 0; font-size:27px; color:#C9D2DB}
+ul{list-style:none; margin:58px 0 0; padding:0; display:grid; grid-template-columns:repeat(3, 1fr); gap:22px}
+li{background:#141B23; border:1px solid #232C36; border-top:4px solid var(--c); border-radius:14px; padding:26px 22px 24px; height:182px; box-sizing:border-box}
+li div{display:flex; align-items:center; gap:14px; height:56px}
+.icon{width:52px; height:52px; flex:none}
+.title{height:26px; width:auto; max-width:240px}
+.uso .title{height:21px}
+li p{margin:20px 0 0; font-size:19.5px; color:#C9D2DB; line-height:1.3}
+.dn{--c:#54C0C4} .uso{--c:#FF9A4D} .zp{--c:#FF6B4A}
+footer{position:absolute; left:72px; bottom:42px; font-weight:700; font-size:22px; color:#8A96A3}

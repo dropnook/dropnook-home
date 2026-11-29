@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>dropnook — two tools for your home server</title>
-<meta name="description" content="dropnook makes two tools for your Unraid server: Drop, instant sharing for your home network, and the Unraid Secretary Office, a whole team that supports you in running your server.">
+<title>dropnook — three tools to host yourself</title>
+<meta name="description" content="dropnook makes three tools for your own server: Drop, instant sharing for your home network, the Unraid Secretary Office, a whole team that supports you in running your server, and Zeropunch, a punch clock that knows nothing about you.">
 <link rel="canonical" href="https://dropnook.app/">
 <link rel="alternate" hreflang="en" href="https://dropnook.app/">
 <link rel="alternate" hreflang="de" href="https://dropnook.app/de/">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="dropnook">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="de_CH">
-<meta property="og:title" content="dropnook — two tools for your home server">
-<meta property="og:description" content="Drop — instant sharing for your home network. Unraid Secretary Office — a whole team for your Unraid server.">
+<meta property="og:title" content="dropnook — three tools to host yourself">
+<meta property="og:description" content="Drop — instant sharing for your home network. Unraid Secretary Office — a whole team for your Unraid server. Zeropunch — a punch clock that knows nothing about you.">
 <meta property="og:url" content="https://dropnook.app/">
 <meta property="og:image" content="https://dropnook.app/social-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="dropnook — Drop and Unraid Secretary Office, two tools for your home server">
+<meta property="og:image:alt" content="dropnook — Drop, Unraid Secretary Office and Zeropunch, three tools to host yourself">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5F7F8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E131A" media="(prefers-color-scheme: dark)">
@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script src="lang.js"></script>
 <script src="theme.js"></script>
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=8">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -60,8 +60,8 @@
    "@type": "WebPage",
    "@id": "https://dropnook.app/#page",
    "url": "https://dropnook.app/",
-   "name": "dropnook — two tools for your home server",
-   "description": "dropnook makes two tools for your Unraid server: Drop, instant sharing for your home network, and the Unraid Secretary Office, a whole team that supports you in running your server.",
+   "name": "dropnook — three tools to host yourself",
+   "description": "dropnook makes three tools for your own server: Drop, instant sharing for your home network, the Unraid Secretary Office, a whole team that supports you in running your server, and Zeropunch, a punch clock that knows nothing about you.",
    "inLanguage": "en",
    "isPartOf": {
     "@id": "https://dropnook.app/#site"
@@ -72,6 +72,9 @@
     },
     {
      "@id": "https://uso.dropnook.app/#software"
+    },
+    {
+     "@id": "https://zeropunch.dropnook.app/#software"
     }
    ]
   },
@@ -125,6 +128,32 @@
    "publisher": {
     "@id": "https://dropnook.app/#org"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://zeropunch.dropnook.app/#software",
+   "name": "Zeropunch",
+   "description": "A punch clock that knows nothing about you.",
+   "url": "https://zeropunch.app/",
+   "sameAs": "https://zeropunch.dropnook.app/",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Time tracking",
+   "operatingSystem": "Web browser; self-hosted: Linux (Docker)",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+   "codeRepository": "https://github.com/dropnook/zeropunch",
+   "image": "https://zeropunch.dropnook.app/social-preview.png",
+   "author": {
+    "@id": "https://dropnook.app/#org"
+   },
+   "publisher": {
+    "@id": "https://dropnook.app/#org"
+   }
   }
  ]
 }</script>
@@ -151,15 +180,15 @@
 
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Made for Unraid</p>
-    <h1>Two helpful tools for your <em>home server</em></h1>
-    <p class="lead">One shares text and files between your devices, the other supports you in running your Unraid server.</p>
+    <p class="kicker">Self-hosted</p>
+    <h1>Three helpful tools for your <em>home server</em></h1>
+    <p class="lead">One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All three run on your own server.</p>
   </div>
 </section>
 
-<section class="products" aria-label="The two products">
+<section class="products" aria-label="The three products">
   <div class="wrap">
-    <ul class="pair">
+    <ul class="pair trio">
       <li class="product dn">
         <h2><img class="icon" src="logos/dropnook-icon.svg" width="52" height="52" alt=""><picture>
           <source media="(prefers-color-scheme: dark)" srcset="logos/drop-title-dark.svg">
@@ -196,16 +225,6 @@
         </p>
         <p class="meta"><a href="https://github.com/dropnook/UnraidSecretaryOffice/blob/main/LICENSE">GPL-3.0-or-later</a> · made for Unraid</p>
       </li>
-    </ul>
-  </div>
-</section>
-
-<section class="also" aria-labelledby="also-title">
-  <div class="wrap">
-    <div class="also-head">
-      <h2 id="also-title">Also by dropnook</h2>
-    </div>
-    <ul class="single">
       <li class="product zp">
         <h2><img class="icon" src="logos/zeropunch-icon.svg" width="52" height="52" alt=""><picture>
           <source media="(prefers-color-scheme: dark)" srcset="logos/zeropunch-title-dark.svg">
@@ -374,7 +393,7 @@
       · <a href="https://drop.dropnook.app/">Drop</a>
       · <a href="https://uso.dropnook.app/">Unraid Secretary Office</a>
       · <a href="https://helminet.ch/">Helminet</a></p>
-    <p class="fine">Unraid is a trademark of Lime Technology, Inc.; AirDrop is a trademark of Apple Inc. Both projects are independent and not affiliated with either company. Helminet is an independent project by helmi1987; the logo and project descriptions come from helminet.ch. This site sets no cookies and loads nothing from third parties.</p>
+    <p class="fine">Unraid is a trademark of Lime Technology, Inc.; AirDrop is a trademark of Apple Inc. dropnook is independent and not affiliated with either company. Helminet is an independent project by helmi1987; the logo and project descriptions come from helminet.ch. This site sets no cookies and loads nothing from third parties.</p>
   </div>
 </footer>
 </body>

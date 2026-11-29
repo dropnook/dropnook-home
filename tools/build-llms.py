@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes llms.txt and llms-full.txt for dropnook.app from the two product cards of the pages.
+"""Writes llms.txt and llms-full.txt for dropnook.app from the product cards of the pages.
 
 The cards (li.product in index.html and de/index.html) are the one source of the words: what each product is, what
 it does, its site, its code and its licence. GitHub adds the language, the topics and the time of the last commit on the default branch (never pushed_at). llms-full.txt

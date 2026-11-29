@@ -1,14 +1,15 @@
 # dropnook.app
 
-The small overview page at **https://dropnook.app/**: it presents dropnook's two tools for the home
-server and sends you on to their own sites.
+The small overview page at **https://dropnook.app/**: it presents dropnook's three tools to host
+yourself and sends you on to their own sites.
 
 | | Site | Code | Licence |
 |---|---|---|---|
 | **Drop** — instant sharing for your home network | https://drop.dropnook.app/ | [dropnook/drop](https://github.com/dropnook/drop) | AGPL-3.0 |
 | **Unraid Secretary Office** — a whole team for your Unraid server | https://uso.dropnook.app/ | [dropnook/UnraidSecretaryOffice](https://github.com/dropnook/UnraidSecretaryOffice) | GPL-3.0-or-later |
+| **Zeropunch** — a punch clock that knows nothing about you | https://zeropunch.dropnook.app/ | [dropnook/zeropunch](https://github.com/dropnook/zeropunch) | AGPL-3.0 |
 
-Below the two products, a quieter section «From the neighbourhood» / «Aus der Nachbarschaft» lists the projects
+Below the three products, a quieter section «From the neighbourhood» / «Aus der Nachbarschaft» lists the projects
 from [helminet.ch](https://helminet.ch/), helmi1987's collection of their own projects (which in turn
 lists Drop and the office), with Benj's own line of introduction. Helminet is an independent
 project; the descriptions are shortened from helminet.ch, the logo is a copy in `logos/`.
@@ -31,19 +32,19 @@ Plain static files, no build step (the neighbourhood cards are refreshed by a sm
 | File | What it is |
 |---|---|
 | `index.html`, `de/index.html` | The page in English and German (Swiss spelling: «ss», never «ß»). Edit both together. |
-| `site.css` | One stylesheet in the family of the two product sites. Each card wears its product's accent (`--dn`, `--uso`); the neighbourhood cards wear none. The pages load it as `site.css?v=N`: raise `N` in both pages when it changes. |
+| `site.css` | One stylesheet in the family of the product sites. Each card wears its product's accent (`--dn`, `--uso`, `--zp`); the three cards stand in two columns, the long one (USO) on the right over both rows; the neighbourhood cards wear none. The pages load it as `site.css?v=N`: raise `N` in both pages when it changes. |
 | `lang.js` | The start page is English; a browser that prefers German goes to `/de/` — unless EN or DE was clicked before, which is kept (`localStorage` `dropnook.lang`). As on both product sites. |
 | `theme.js` | The ☀/☾ switch: light, dark, or automatic as the system; a second click on the chosen side goes back to automatic (`dropnook.theme`). Pictures with a `prefers-color-scheme` `<source>` follow the choice. |
 | `logos/` | The products' title graphics and icons. `drop-title-*.svg` is the app's name «Drop» in the lettering of the brand's wordmark, made here. Copied unchanged: `dropnook-title-*.svg` (the brand's wordmark) from `dropnook.app/docs`, `dropnook-icon.svg` from `dropnook.app/static/icon.svg` (the same drop as `docs/icon.png`), `uso-title-*.svg` and `uso-icon.svg` from the office's site. `helminet-wide-*.svg` and `helminet-icon-*.svg` are copies of `https://helminet.ch/logo/wide-*.svg` and `icon-*.svg` (light: blue, dark: white), checked: plain paths, no scripts, no links. |
 | `icon.svg`, `icon.png`, `apple-touch-icon.png`, `favicon.ico` | The dropnook avatar (from the GitHub profile), rounded for the tab; the PNGs and the ICO are renders of it. |
-| `social-preview.png` | 1200×630 card with both names, rendered from a small HTML card in headless Chrome. |
+| `social-preview.png` | 1200×630 card with the three names, a screenshot of `tools/social-card.html` at that size in headless Chrome. |
 | `robots.txt`, `sitemap.xml` | For search engines; the sitemap lists `/` and `/de/` with hreflang. |
-| `llms.txt`, `llms-full.txt` | For AI search and for helminet.ch: both products in the layout of helminet's own `llms-full.txt` (German description, logos as extra keys). Written by `tools/build-llms.py` from the product cards and GitHub (language, topics, last push) — edit the cards, never these files; the daily workflow rewrites them. |
+| `llms.txt`, `llms-full.txt` | For AI search and for helminet.ch: the products in the layout of helminet's own `llms-full.txt` (German description, logos as extra keys). Written by `tools/build-llms.py` from the product cards and GitHub (language, topics, last push) — edit the cards, never these files; the daily workflow rewrites them. |
 
 The pages carry canonical and hreflang links (en, de, x-default), Open Graph tags and schema.org JSON-LD: the
-`Organization` dropnook, the `WebSite`, the `WebPage`, and one `SoftwareApplication` per product. The two
+`Organization` dropnook, the `WebSite`, the `WebPage`, and one `SoftwareApplication` per product. The
 applications use the same `@id` as on their own sites (`https://drop.dropnook.app/#software`,
-`https://uso.dropnook.app/#software`), so search engines can join them.
+`https://uso.dropnook.app/#software`, `https://zeropunch.dropnook.app/#software`), so search engines can join them.
 
 ## Checking it
 

@@ -85,20 +85,24 @@ h1,h2,h3{line-height:1.15; letter-spacing:-.02em; margin:0}
 
 /* ---------------------------------------------------------------- Hero */
 .hero{padding:76px 0 40px; text-align:center;
-      background:radial-gradient(640px 360px at 22% 0%, var(--dn-soft), transparent 70%),
-                 radial-gradient(640px 360px at 78% 0%, var(--uso-soft), transparent 70%)}
+      background:radial-gradient(560px 340px at 14% 0%, var(--dn-soft), transparent 70%),
+                 radial-gradient(560px 340px at 50% 0%, var(--uso-soft), transparent 70%),
+                 radial-gradient(560px 340px at 86% 0%, var(--zp-soft), transparent 70%)}
 .kicker{color:var(--muted); font-weight:700; font-size:14px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 14px}
 h1{font-size:clamp(2.1rem, 5vw, 3.4rem); font-weight:780; letter-spacing:-.03em; max-width:22em; margin:0 auto}
 /* the key words in both products' colours, as in the avatar's dot */
 h1 em{font-style:normal; color:var(--dn);
-      background:linear-gradient(90deg, var(--dn), var(--uso)); -webkit-background-clip:text; background-clip:text;
+      background:linear-gradient(90deg, var(--dn), var(--uso), var(--zp)); -webkit-background-clip:text; background-clip:text;
       -webkit-text-fill-color:transparent; white-space:nowrap}
 .lead{font-size:1.15rem; color:var(--ink-2); margin:20px auto 0; max-width:36em}
 
-/* ---------------------------------------------------------------- The two products */
+/* ---------------------------------------------------------------- The three products */
 .products{padding:28px 0 88px}
 .pair{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:24px; max-width:1040px; margin:0 auto;
       list-style:none; padding:0}
+/* three products in two columns: the long card (USO) takes the right column over both rows, the two
+   shorter ones stand above each other on the left. Three columns would leave them half empty. */
+.pair.trio .product.uso{grid-row:span 2}
 .product{--accent:var(--dn); --accent-soft:var(--dn-soft); --on-accent:var(--dn-on);
          display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line);
          border-top:4px solid var(--accent); border-radius:var(--radius); padding:30px 30px 26px; box-shadow:var(--shadow)}
@@ -112,12 +116,6 @@ h1 em{font-style:normal; color:var(--dn);
 .product:hover{transform:translateY(-2px); cursor:pointer}
 @media (prefers-reduced-motion:reduce){ .product, .product:hover{transition:none; transform:none} }
 .product.zp{--accent:var(--zp); --accent-soft:var(--zp-soft); --on-accent:var(--zp-on)}
-.also{padding:0 0 72px}
-.also .also-head{max-width:1040px; margin:0 auto 18px}
-.also .also-head h2{margin:0 0 4px; font-size:22px}
-.also .also-head p{margin:0; color:var(--muted)}
-.also .single{list-style:none; padding:0; margin:0 auto; max-width:1040px; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:24px}
-@media (max-width:860px){ .also .single{grid-template-columns:1fr; max-width:600px} }
 .product h2{display:flex; align-items:center; gap:14px; min-height:56px; margin:0}
 .product .icon{width:52px; height:52px; flex:none}
 .product picture{min-width:0; flex:1}

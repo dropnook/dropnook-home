@@ -1,6 +1,6 @@
 # dropnook.app
 
-> Two helpful tools for your home server. One shares text and files between your devices, the other supports you in running your Unraid server.
+> Three helpful tools for your home server. One shares text and files between your devices, one supports you in running your Unraid server, one clocks your working time. All three run on your own server.
 
 dropnook makes tools for the home server, made for Unraid. German: https://dropnook.app/de/ · the full list: https://dropnook.app/llms-full.txt
 
