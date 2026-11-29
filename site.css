@@ -196,6 +196,8 @@ h1 em{font-style:normal; color:var(--dn);
   .kicker{font-size:12.5px}
   /* the site's button takes the room, GitHub keeps its size: the same in both cards */
   .product .ctas{display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:10px}
+  /* a card with more than three buttons: the main one takes the whole row, or its address would not fit */
+  .product .ctas:has(.btn:nth-child(4)) .btn.two{grid-column:1 / -1}
   .product .ctas .btn{padding-left:14px; padding-right:14px}
   .neighbours{padding:44px 0 52px}
   .nb-from{flex-direction:column; align-items:flex-start; gap:12px; margin-top:26px}

@@ -1,6 +1,6 @@
 # dropnook.app
 
-The small overview page at **https://dropnook.app/**: it presents dropnook's three tools to host
+The small overview page at **https://dropnook.app/**: it presents dropnook's apps to host
 yourself and sends you on to their own sites.
 
 | | Site | Code | Licence |
