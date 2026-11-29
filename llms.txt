@@ -1,6 +1,6 @@
 # dropnook.app
 
-> Two helpful tools for your home server. One shares text and files between your devices, the other supports you in running your Unraid server. Take the one you need — or both.
+> Two helpful tools for your home server. One shares text and files between your devices, the other supports you in running your Unraid server.
 
 dropnook makes tools for the home server, made for Unraid. German: https://dropnook.app/de/ · the full list: https://dropnook.app/llms-full.txt
 
@@ -8,7 +8,7 @@ dropnook makes tools for the home server, made for Unraid. German: https://dropn
 
 - [Drop](https://drop.dropnook.app/): Instant sharing for your home network — like AirDrop, but for every device and every system. Code: https://github.com/dropnook/drop (AGPL-3.0)
 - [Unraid Secretary Office](https://uso.dropnook.app/): A whole team supports you in running your Unraid server — eleven characters, each looking after one part of it. Code: https://github.com/dropnook/UnraidSecretaryOffice (GPL-3.0-or-later)
-- [Zeropunch](https://zeropunch.dropnook.app/): A punch clock that knows nothing about you; use it right away or run your own copy (https://github.com/dropnook/zeropunch#self-hosting). Code: https://github.com/dropnook/zeropunch (AGPL-3.0)
+- [Zeropunch](https://zeropunch.dropnook.app/): A punch clock that knows nothing about you. Code: https://github.com/dropnook/zeropunch (AGPL-3.0)
 
 ## From the neighbourhood
 
