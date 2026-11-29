@@ -75,10 +75,13 @@ h1,h2,h3{line-height:1.15; letter-spacing:-.02em; margin:0}
 .btn{display:inline-flex; flex-direction:column; align-items:center; justify-content:center;
      background:var(--accent); color:var(--on-accent); text-decoration:none;
      font-weight:650; font-size:16px; padding:12px 22px; border-radius:10px; border:1px solid var(--accent);
-     transition:filter .15s, background .15s}
-.btn:hover{filter:brightness(1.08)}
+     transition:background .15s}
+/* Hover lightens with a wash, never with `filter`: a filter makes the button the containing block of
+   its ::after, so the card-wide click area of a product card (below) shrank to the button the moment
+   the pointer was over it, and a click on the card's text went nowhere. */
+.btn:hover{background-image:linear-gradient(rgb(255 255 255 / .14), rgb(255 255 255 / .14))}
 .btn.ghost{background:transparent; color:var(--accent); border-color:var(--line)}
-.btn.ghost:hover{background:var(--accent-soft); filter:none}
+.btn.ghost:hover{background:var(--accent-soft)}
 .btn.small{font-size:14px; padding:7px 14px; border-radius:8px}
 .btn.two{line-height:1.25; padding:9px 22px}
 .btn.two small{font-size:13px; font-weight:550; opacity:.85}
@@ -109,8 +112,8 @@ h1 em{font-style:normal; color:var(--dn);
 .product.uso{--accent:var(--uso); --accent-soft:var(--uso-soft); --on-accent:var(--uso-on)}
 /* the whole card opens the product's site (its first button stretched over the card); GitHub and the licence stay their own links */
 .product{position:relative; transition:transform .15s ease, box-shadow .15s ease}
-/* The main button's ::after spans the whole card; it must lie above the positioned list items (or a
-   hovered card sends the first click to the text), and the other links above it. */
+/* The main button's ::after spans the whole card, above the text, and the other links lie above it.
+   Nothing on that button may make it a containing block (filter, transform, contain …), see .btn:hover. */
 .product .btn.two::after{content:""; position:absolute; inset:0; border-radius:var(--radius); z-index:1}
 .product .btn.ghost, .product .meta a{position:relative; z-index:2}
 .product:hover{transform:translateY(-2px); cursor:pointer}
