@@ -55,8 +55,8 @@ A punch clock that knows nothing about you. One button, «Punch in/out», and a 
 - Webseite: https://zeropunch.dropnook.app/
 - Sprache: JavaScript
 - Lizenz: AGPL-3.0
-- Letzte Änderung: 2026-11-29
-- Letzter Commit: 2026-11-29T23:06:15Z
+- Letzte Änderung: 2026-12-01
+- Letzter Commit: 2026-12-01T18:49:44Z
 - Tags: end-to-end-encryption, privacy, punch-clock, pwa, stempel-uhr, stempeluhr, time-tools, time-tracking, timetools, zero-knowledge, zero-trust, zeropunch
 - Beschreibung (de): Eine Stempeluhr, die nichts über dich weiss. Ein Knopf, «Punch in/out», und eine Liste deiner Zeiten — auf dem Handy, im Browser. Punchen mit NFC-Kleber: Handy an den Kleber an Spind, Pult, Notebook oder Tasche halten, und der Punch ist gemacht. Jeder Punch wird schon im Browser verschlüsselt; der Server sieht nie eine Arbeitszeit. Keine E-Mail, kein echter Name. Sofort nutzbar, ohne eigenen Server — oder als eigene Kopie selbst betreiben, mit Docker.
 - Kurz (en): A punch clock that knows nothing about you.
