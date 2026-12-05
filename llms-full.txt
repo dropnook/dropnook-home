@@ -35,8 +35,8 @@ A whole team supports you in running your Unraid server — eleven characters, e
 - Webseite: https://uso.dropnook.app/
 - Sprache: PHP
 - Lizenz: GPL-3.0-or-later
-- Letzte Änderung: 2026-11-29
-- Letzter Commit: 2026-11-29T20:28:32Z
+- Letzte Änderung: 2026-12-05
+- Letzter Commit: 2026-12-05T11:49:32Z
 - Tags: backup, btrfs, docker, emby-cache, embycache, embychache, fanboy, homelab, kopia, mediacache, restore, self-hosted, snapshot, snapshots, unraid, unraid-plugin, unraid-secretary-office, unraidsecretaryoffice, uso, zfs
 - Beschreibung (de): Ein ganzes Team unterstützt dich bei deiner Serveradministration — elf Figuren, jede kümmert sich um einen Teil davon. Herr Backupsi sichert nach deinem Zeitplan, mit Kopia verschlüsselt auch ausser Haus; Herr Restori holt Apps, VMs, ganze Shares oder einzelne Dateien von überall zurück, wo eine Kopie liegt, und übt es regelmässig; ein Partner-Server bewahrt deine Kopien auf, auf Wunsch über das eigene Tailscale-Netz des Sekretariats; Frau Snapshotini führt die Snapshots. Frau Moverelli hält den Pool schnell und aufgeräumt, Jack Streamer legt bereit, was als Nächstes in Emby, Jellyfin und Plex läuft. Fanboy regelt die Lüfter am Mainboard nach dem, was wirklich warm wird: bis zu acht Zonen, in jeder eine eigene Kurve pro Art von Wärmequelle — Disks, SSDs, NVMe, CPU, Mainboard, RAM —, jeder Lüfter vermessen, und er regelt weiter, auch wenn das Array steht. Der Nachtwächter wacht über Anmeldungen, Container, Daten und Netzwerk und meldet nur, was neu ist; Frau Protokolli bringt alle Protokolle an einen Ort, Frau Putzteufel räumt weg, was niemand mehr braucht. Der Teamchef schlägt vor, wen du einstellst, der Berater installiert mit dir, was fehlt — ein Plugin für Unraid 7.3.2 oder neuer, hinter Unraids Login.
 - Kurz (en): A whole team supports you in running your Unraid server — eleven characters, each looking after one part of it.
